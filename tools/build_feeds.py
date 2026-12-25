@@ -11,6 +11,7 @@ from pathlib import Path
 RSS = "https://www.novinky.cz/rss"
 NS = "{https://www.seznam.cz}"
 OUT = Path(__file__).resolve().parent.parent / "feeds"
+SKIP = "/clanek/vtipy-"  # obrázkové vtipy nemají žádný text ke čtení
 KEEP = 60  # článků na rubriku; starší se zahodí
 # soubor -> štítky z <szn:sections>; None = vše
 FEEDS = {
@@ -33,6 +34,8 @@ def parse(data):
         if not (title and url and date):
             continue
         when = parsedate_to_datetime(date).astimezone(timezone.utc)
+        if SKIP in url:
+            continue
         rows.append({
             "id": item.findtext("guid") or url,
             "title": title.strip(),
@@ -57,7 +60,7 @@ def main():
     for name, tags in FEEDS.items():
         path = OUT / f"{name}.json"
         old = json.loads(path.read_text("utf-8"))["items"] if path.exists() else []
-        merged = {r["id"]: r for r in old}
+        merged = {r["id"]: r for r in old if SKIP not in r["url"]}
         merged.update({r["id"]: r for r in rows if tags is None or tags & set(r["sections"])})
         items = sorted(merged.values(), key=lambda r: r["date"], reverse=True)[:KEEP]
         path.write_text(json.dumps({"items": items}, ensure_ascii=False, indent=1) + "\n", "utf-8")

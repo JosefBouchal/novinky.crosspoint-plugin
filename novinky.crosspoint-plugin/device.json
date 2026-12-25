@@ -51,13 +51,11 @@
     "url": "https://r.jina.ai/{url}",
     "method": "GET",
     "headers": {
-      "X-Return-Format": "markdown",
-      "X-Retain-Links": "text",
-      "X-Retain-Images": "none",
+      "X-Return-Format": "text",
       "X-Target-Selector": "h1, [data-dot='ogm-article-perex'], article[data-dot='ogm-content']",
-      "X-Remove-Selector": "[data-dot='mol-embed'], [data-dot='mol-carousel'], [data-dot='mol-document-link'], [data-dot='mol-figure'], [data-dot='ogm-related-tags'], [data-dot='mol-social-share-buttons'], [data-dot='ogm-text-to-speech'], [data-dot='feed-item']"
+      "X-Remove-Selector": "#accessibility-article, [data-e2e='mol-advert'], [data-dot='mol-embed'], [data-dot='mol-carousel'], [data-dot='mol-document-link'], [data-dot='mol-figure'], [data-dot='ogm-related-tags'], [data-dot='mol-social-share-buttons'], [data-dot='ogm-text-to-speech'], [data-dot='feed-item']"
     },
     "dest_dir": "/Novinky",
-    "filename": "{title}.md"
+    "filename": "{title}.txt"
   }
 }
