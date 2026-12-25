@@ -1,0 +1,63 @@
+{
+  "title": "Novinky.cz",
+  "description": "Nejnovější články z Novinky.cz pro čtení offline.",
+  "browse": {
+    "format": "json",
+    "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/vse.json",
+    "items": "items",
+    "fields": {
+      "title": "title",
+      "author": "perex",
+      "id": "id",
+      "url": "url"
+    },
+    "page_size": 16,
+    "lists": [
+      {
+        "title": "Vše",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/vse.json"
+      },
+      {
+        "title": "Domácí",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/domaci.json"
+      },
+      {
+        "title": "Zahraniční",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/zahranicni.json"
+      },
+      {
+        "title": "Krimi",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/krimi.json"
+      },
+      {
+        "title": "Ekonomika",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/ekonomika.json"
+      },
+      {
+        "title": "Kultura",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/kultura.json"
+      },
+      {
+        "title": "Lifestyle a koktejl",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/lifestyle.json"
+      },
+      {
+        "title": "Technika a věda",
+        "url": "https://raw.githubusercontent.com/JosefBouchal/novinky.crosspoint-plugin/main/feeds/technika.json"
+      }
+    ]
+  },
+  "download": {
+    "url": "https://r.jina.ai/{url}",
+    "method": "GET",
+    "headers": {
+      "X-Return-Format": "markdown",
+      "X-Retain-Links": "text",
+      "X-Retain-Images": "none",
+      "X-Target-Selector": "h1, [data-dot='ogm-article-perex'], article[data-dot='ogm-content']",
+      "X-Remove-Selector": "[data-dot='mol-embed'], [data-dot='mol-carousel'], [data-dot='mol-document-link'], [data-dot='mol-figure'], [data-dot='ogm-related-tags'], [data-dot='mol-social-share-buttons'], [data-dot='ogm-text-to-speech'], [data-dot='feed-item']"
+    },
+    "dest_dir": "/Novinky",
+    "filename": "{title}.md"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "novinky",
+  "title": "Novinky.cz",
+  "description": "Nejnovější články z Novinky.cz pro čtení offline.",
+  "version": "0.2.0",
+  "files": [
+    "manifest.json",
+    "device.json",
+    "README.md"
+  ]
+}
