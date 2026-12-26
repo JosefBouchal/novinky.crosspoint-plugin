@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40615518",
+   "title": "Zemřel průkopník bigbítu Jan Obermayer",
+   "perex": "Patřil k průkopníkům bigbítu u nás. Hrál v kapelách Sputnici či Matadors, později se stal kapelníkem formace George & Beatovens, která doprovázela Petra Nováka. Byl autorem několika písní v jeho reper",
+   "url": "https://www.novinky.cz/clanek/kultura-hudba-zemrel-prukopnik-bigbitu-jan-obermayer-40615518",
+   "date": "2026-12-26T21:25:10Z",
+   "sections": [
+    "Hudba",
+    "Kultura"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615513",
+   "title": "Chyběla sebereflexe, reagují opoziční politici na Babišův projev",
+   "perex": "Opoziční politici postrádali v sobotním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z vyjádření př",
+   "url": "https://www.novinky.cz/clanek/domaci-chybela-sebereflexe-reaguji-opozicni-politici-na-babisuv-projev-40615513",
+   "date": "2026-12-26T20:29:48Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615512",
+   "title": "Polský vzdušný prostor narušil ruský dron",
+   "perex": "Polský vzdušný prostor dnes večer narušil ruský dron. Na síti X o tom informovala polská armáda. Podle předběžných zjištění byl incident nejpravděpodobněji důsledkem působení ukrajinských prostředků r",
+   "url": "https://www.novinky.cz/clanek/zahranicni-polsky-vzdusny-prostor-narusil-rusky-dron-40615512",
+   "date": "2026-12-26T20:25:22Z",
+   "sections": [
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615319",
+   "title": "Válka s Íránem zasáhne energetiku na desítky let, varoval šéf Mezinárodní agentury pro energii",
+   "perex": "Válka Spojených států a Izraele s Íránem zásadně mění světovou energetiku. Podle výkonného ředitele Mezinárodní agentury pro energii (IEA) Fatiha Birola se její důsledky budou projevovat ještě čtvrt s",
+   "url": "https://www.novinky.cz/clanek/ekonomika-valka-s-iranem-zasahne-energetiku-na-desitky-let-varoval-sef-mezinarodni-agentury-pro-energii-40615319",
+   "date": "2026-12-26T20:12:15Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40615479",
    "title": "Vláda začne snižovat schodek rozpočtu, uvedl ve vánočním projevu Babiš",
    "perex": "Premiér Andrej Babiš (ANO) v sobotu večer vystoupil s vánočním projevem. Na rozdíl od loňského roku, kdy krátce po návratu do Strakovy akademie promluvil jen na svých sociálních sítích, letos hovořil ",
@@ -61,7 +105,7 @@
   {
    "id": "https://www.novinky.cz/clanek/40615344",
    "title": "SEX, STORY, ROKENROL: Lemmy Kilmister z Motörhead zemřel dva dny po zjištění své diagnózy",
-   "perex": "Poslední dva roky života trápily Lemmyho Kilmistera, zpěváka a baskytaristu britské kapely Motörhead, zdravotní potíže. Přesto chlapík, jenž strávil polovinu kariéry se sklenicí Jacka Danielse lehounc",
+   "perex": "Poslední dva roky života trápily Lemmyho Kilmistera, zpěváka a baskytaristu britské kapely Motörhead, zdravotní potíže. Přesto chlapík, jenž strávil značnou část kariéry se sklenicí Jacka Danielse leh",
    "url": "https://www.novinky.cz/clanek/kultura-hudba-sex-story-rokenrol-lemmy-kilmister-z-motorhead-zemrel-dva-dny-po-zjisteni-sve-diagnozy-40615344",
    "date": "2026-12-26T15:25:00Z",
    "sections": [
@@ -639,52 +683,6 @@
    "sections": [
     "Koktejl",
     "Kraj Vysočina"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40601045",
-   "title": "KVÍZ: 35 let od rozpadu Sovětského svazu",
-   "perex": "Před 35 lety zmizel z mapy Sovětský svaz, jedna z určujících mocností 20. století. Jeho rozpad zásadně proměnil politické uspořádání Evropy i světa a uzavřel jednu významnou kapitolu moderních dějin. ",
-   "url": "https://www.novinky.cz/clanek/zahranicni-kviz-35-let-od-rozpadu-sovetskeho-svazu-40601045",
-   "date": "2026-12-26T04:01:00Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614622",
-   "title": "Úspory utopil v hazardu, Grok mu nabídl podrobný návod k sebevraždě",
-   "perex": "Sedmadvacetiletý Richard Webb z amerického Marylandu si v červnu minulého roku předplatil chatbota Grok od společnosti Elona Muska. Původně od něj chtěl jen občasnou pomoc se sportovními sázkami, brzy",
-   "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-uspory-utopil-v-hazardu-grok-mu-nabidl-podrobny-navod-k-sebevrazde-40614622",
-   "date": "2026-12-25T23:48:00Z",
-   "sections": [
-    "AI",
-    "Internet a PC",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614953",
-   "title": "V jeho šatech se vdávala Kennedyová. Valentino teď ztratil zakladatele i miliardy",
-   "perex": "Oblékala světové celebrity Jacqueline Kennedyovou i Julii Robertsovou, teď italská značka Valentino přišla podle svého spolumajitele o většinu hodnoty. Francouzský koncern Kering odepíše zhruba 1,2 mi",
-   "url": "https://www.novinky.cz/clanek/ekonomika-v-jeho-satech-se-vdavala-kennedyova-valentino-ted-ztratil-zakladatele-i-miliardy-40614953",
-   "date": "2026-12-25T21:30:00Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615474",
-   "title": "První vánoční příměří na Ukrajině skončilo",
-   "perex": "Ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou, žádná ze stran během něj nehlásila rozsáhlé útoky na dlouhé vzdálenosti.",
-   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-primeri-na-ukrajine-skoncilo-40615474",
-   "date": "2026-12-25T21:21:06Z",
-   "sections": [
-    "Válka na Ukrajině",
-    "Stalo se",
-    "Zahraniční"
    ]
   }
  ]
