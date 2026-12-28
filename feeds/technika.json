@@ -1,6 +1,42 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40615807",
+   "title": "Donio varuje dárce. Útočník se dostal k údajům o jejich platbách",
+   "perex": "Dárcovská platforma Donio upozorňuje na bezpečnostní incident u svého dodavatele platebních služeb. Útočník získal přístup k přehledům plateb, které mohou obsahovat e-mailové adresy, jména i část údaj",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-donio-varuje-darce-utocnik-se-dostal-k-udajum-o-jejich-platbach-40615807",
+   "date": "2026-12-28T19:04:58Z",
+   "sections": [
+    "Bezpečnost",
+    "Internet a PC",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40614112",
+   "title": "AI našla podezřelá data ve stovkách studií. I v práci nobelisty",
+   "perex": "S nástupem umělé inteligence se vědci obávali jejího nadměrného využívání při falšování vědeckých dat. Jak se ale ukazuje, nemusí jen škodit. Aktuálně vědcům pomáhá hledat podezřelé hodnoty a údaje v ",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-ai-nasla-podezrela-data-ve-stovkach-studii-i-v-praci-nobelisty-40614112",
+   "date": "2026-12-28T14:47:00Z",
+   "sections": [
+    "AI",
+    "Internet a PC",
+    "Věda a školy",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615724",
+   "title": "Výměna čerpadla chladicího systému na ISS pokračuje, astronauti ji dokončí při dalším výstupu",
+   "perex": "Anil Menon z amerického Národního úřadu pro letectví a vesmír (NASA) a Joshua Kutryk z Kanadské kosmické agentury (CSA) se v neděli vydali na druhý výstup do volného prostoru v rámci série prací, jeji",
+   "url": "https://www.novinky.cz/clanek/veda-skoly-vymena-cerpadla-chladiciho-systemu-na-iss-pokracuje-astronauti-ji-dokonci-pri-dalsim-vystupu-40615724",
+   "date": "2026-12-28T14:28:45Z",
+   "sections": [
+    "Věda a školy"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40615498",
    "title": "„Za zahraniční internet si připlaťte.“ Rusko chystá další omezení pro vlastní občany",
    "perex": "Ruští uživatelé mobilního internetu by mohli za přístup k zahraničním službám platit navíc. Ministerstvo digitálního rozvoje chce získat pravomoc stanovit objem dat, po jehož překročení přijde příplat",

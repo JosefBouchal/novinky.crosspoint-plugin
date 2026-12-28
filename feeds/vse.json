@@ -1,6 +1,350 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40615807",
+   "title": "Donio varuje dárce. Útočník se dostal k údajům o jejich platbách",
+   "perex": "Dárcovská platforma Donio upozorňuje na bezpečnostní incident u svého dodavatele platebních služeb. Útočník získal přístup k přehledům plateb, které mohou obsahovat e-mailové adresy, jména i část údaj",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-donio-varuje-darce-utocnik-se-dostal-k-udajum-o-jejich-platbach-40615807",
+   "date": "2026-12-28T19:04:58Z",
+   "sections": [
+    "Bezpečnost",
+    "Internet a PC",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615803",
+   "title": "Polský premiér si rýpl do Fica",
+   "perex": "Polský premiér Donald Tusk si rýpl do svého slovenského protějšku Roberta Fica kvůli jeho prohlášení o údajné potřebě vztahu mezi Ruskem a EU. Uvedl to na síti X.",
+   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-tusk-si-rypl-do-fica-40615803",
+   "date": "2026-12-28T18:18:05Z",
+   "sections": [
+    "Evropa",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615800",
+   "title": "Rusko chystá další raketový útok na ukrajinskou infrastrukturu, upozornil Zelenskyj",
+   "perex": "Rusko chystá další masivní útok na ukrajinskou infrastrukturu a mohlo by použít až 70 střel různých typů. V pondělí to oznámil ukrajinský prezident Volodymyr Zelenskyj s odkazem na zjištění vojenské r",
+   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-chysta-dalsi-raketovy-utok-na-ukrajinskou-infrastrukturu-upozornil-zelenskyj-40615800",
+   "date": "2026-12-28T17:39:01Z",
+   "sections": [
+    "Válka na Ukrajině",
+    "Stalo se",
+    "Evropa",
+    "Zahraniční"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615719",
+   "title": "Ve výběrovém řízení na nového předsedu Vrchního soudu v Praze uspěl Jiří Grygar",
+   "perex": "Nástupcem současného předsedy Vrchního soudu v Praze Luboše Dörfla bude Jiří Grygar, dosavadní předseda Krajského soudu v Praze. Z celkem šesti kandidátů jej vybrala pětičlenná komise, kterou koncem l",
+   "url": "https://www.novinky.cz/clanek/domaci-ve-vyberovem-rizeni-na-noveho-predsedu-vrchniho-soudu-v-praze-uspel-jiri-grygar-40615719",
+   "date": "2026-12-28T17:25:21Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615790",
+   "title": "Spor dvou příbuzných ve Žďáru skončil pobodáním",
+   "perex": "Krvavým zraněním po pobodání a následným zásahem policie a záchranářů skončil v sobotu rodinný spor v domě ve Žďáru nad Sázavou. Policisté zadrželi 53letého muže, který je podezřelý z pokusu o těžké u",
+   "url": "https://www.novinky.cz/clanek/krimi-spor-dvou-pribuznych-ve-zdaru-skoncil-pobodanim-40615790",
+   "date": "2026-12-28T17:15:26Z",
+   "sections": [
+    "Krimi",
+    "Stalo se",
+    "Kraj Vysočina"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615794",
+   "title": "Výměna dalších 700 zajatců mezi Ruskem a Ukrajinou se uskuteční 30. prosince",
+   "perex": "Další výměna po 700 válečných zajatcích mezi Ukrajinou a Ruskem se uskuteční 30. prosince. V pondělí o tom informoval předseda poslaneckého klubu ukrajinské vládnoucí strany Sluha národa Davyd Aracham",
+   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-vymena-dalsich-700-zajatcu-mezi-ruskem-a-ukrajinou-se-uskutecni-30-prosince-40615794",
+   "date": "2026-12-28T16:44:51Z",
+   "sections": [
+    "Válka na Ukrajině",
+    "Stalo se",
+    "Evropa",
+    "Zahraniční"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615791",
+   "title": "Nehoda kamionu zablokovala pražský výjezd na D6",
+   "perex": "Kamion zlomený do jedničky zablokoval v pondělí odpoledne výjezd z Prahy směrem na dálnici D6. Soupravu vyprostili přivolaní hasiči.",
+   "url": "https://www.novinky.cz/clanek/krimi-nehoda-kamionu-zablokovala-prazsky-vyjezd-na-d6-40615791",
+   "date": "2026-12-28T16:36:10Z",
+   "sections": [
+    "Krimi",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615779",
+   "title": "V Japonsku popravili vraha ze Sagamihary, který zabil 19 lidí s postižením",
+   "perex": "Deset let po jedné z nejhorších masových vražd v poválečném Japonsku byl popraven její pachatel. Satoši Uemacu, který v roce 2016 v ústavu nedaleko Tokia ubodal 19 lidí s mentálním postižením, v pondě",
+   "url": "https://www.novinky.cz/clanek/zahranicni-svet-v-japonsku-popravili-vraha-ze-sagamihary-ktery-zabil-19-lidi-s-postizenim-40615779",
+   "date": "2026-12-28T16:29:10Z",
+   "sections": [
+    "Svět",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615788",
+   "title": "Fico navrhl Putinovi častější opakování příměří a výměn zajatců",
+   "perex": "Slovenský premiér Robert Fico (Směr) měl při pondělním jednání v Kremlu navrhnout ruskému prezidentovi Vladimiru Putinovi častější opakování příměří a výměn válečných zajatců. Fico neřekl, jak Putin n",
+   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-navrhl-putinovi-castejsi-opakovani-primeri-a-vymen-zajatcu-40615788",
+   "date": "2026-12-28T16:19:31Z",
+   "sections": [
+    "Evropa",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615784",
+   "title": "Maledivy zařadily zpátečku. Turisté mohou slavit svátky i silvestra",
+   "perex": "Vánoční stromky, Santa Claus ani bujaré oslavy příchodu nového roku nakonec z luxusních maledivských resortů nezmizí. Vláda ostrovního ráje po kritice nařízení zakazujícího oslavy neislámských svátků ",
+   "url": "https://www.novinky.cz/clanek/cestovani-maledivy-zaradily-zpatecku-turiste-mohou-slavit-svatky-i-silvestra-40615784",
+   "date": "2026-12-28T16:08:09Z",
+   "sections": [
+    "Cestování"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615787",
+   "title": "Střela, která dopadla do Finska, byla ruská, přiznal Putin",
+   "perex": "Ruský prezident Vladimir Putin v pondělí v rozhovoru s finským prezidentem Alexanderem Stubbem uvedl, že střela, jež minulý týden pronikla do Finska, byla ruská. Důvodem měla být technická závada, tvr",
+   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-strela-ktera-dopadla-do-finska-byla-ruska-priznal-to-rusky-prezident-putin-40615787",
+   "date": "2026-12-28T16:04:51Z",
+   "sections": [
+    "Evropa",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615775",
+   "title": "Babiš ke Kubě mlčí. Nechce si naštvat voliče, komentují experti",
+   "perex": "Premiér Andrej Babiš (ANO) k americkému útoku na Kubu zatím mlčí a hnutí ANO reaguje zdrženlivěji než opozice, která útok převážně odsoudila. Podle expertů je situace kolem Kuby pro vládní voliče jen ",
+   "url": "https://www.novinky.cz/clanek/domaci-babis-ke-kube-mlci-nechce-si-nastvat-volice-komentuji-experti-40615775",
+   "date": "2026-12-28T16:04:22Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615743",
+   "title": "Vánoční nadílka pro zvířata. Zoo Praha rozdává stovky neprodaných stromků",
+   "perex": "Zhruba 300 neprodaných vánočních stromků dostávají od 28. do 30. prosince zvířata v pražské zoologické zahradě. Zatímco sloni si s jehličnany hrají a okusují jejich větve, gorily mají stromky ozdobené",
+   "url": "https://www.novinky.cz/clanek/koktejl-vanocni-nadilka-pro-zvirata-zoo-praha-rozdava-stovky-neprodanych-stromku-40615743",
+   "date": "2026-12-28T15:59:46Z",
+   "sections": [
+    "Koktejl",
+    "Stalo se",
+    "Hlavní město Praha"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615781",
+   "title": "Na ulici bodal do náhodné oběti a dostal 17 let. Popelář z Klatovska se oběsil v cele",
+   "perex": "Letos v únoru odcházel Adam Chmura (27) z Krajského soudu v Plzni smířený se 17letým vězením za pokus o vraždu, když se na ulici v Sušici vrhl s nožem na náhodného muže a začal ho bodat do hrudi a krk",
+   "url": "https://www.novinky.cz/clanek/krimi-na-ulici-bodal-do-nahodne-obeti-a-dostal-17-let-popelar-z-klatovska-se-obesil-v-cele-40615781",
+   "date": "2026-12-28T15:55:47Z",
+   "sections": [
+    "Krimi",
+    "Stalo se",
+    "Plzeňský kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615643",
+   "title": "Směju se, když slyším, že se Tichá dohoda rozpadla, říká kytarista Dan Šustr",
+   "perex": "Rok 1986 přivedl do českého hudebního světa kapely, jež v něm zanechaly hlubokou stopu. Jsou to mimo jiné Buty, Dunaj, Debustrol, Motorband, Vltava, Znouzectnost a také Tichá dohoda. Všechny letos osl",
+   "url": "https://www.novinky.cz/clanek/kultura-hudba-smeju-se-kdyz-slysim-ze-se-ticha-dohoda-rozpadla-rika-kytarista-dan-sustr-40615643",
+   "date": "2026-12-28T15:21:00Z",
+   "sections": [
+    "Hudba",
+    "Kultura"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615768",
+   "title": "Americký útok na Kubu se ekonomiky příliš nedotkne, shodují se analytici",
+   "perex": "Americký vojenský úder na kubánskou metropoli Havanu bude mít pravděpodobně jen omezené dopady na světovou ekonomiku, jeho význam je především geopolitický. Vyplývá to z hodnocení analytiků, podle nic",
+   "url": "https://www.novinky.cz/clanek/ekonomika-americky-utok-na-kubu-se-ekonomiky-prilis-nedotkne-shoduji-se-analytici-40615768",
+   "date": "2026-12-28T15:16:25Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615767",
+   "title": "Naprostý úspěch. Kuba měla tajné zbraně, prohlásil Trump",
+   "perex": "Kuba představovala přímé ohrožení a byla základnou pro nepřátele USA. Americké útoky splnily vojenské cíle a další akce nebude třeba, oznámil v pondělí americký prezident Donald Trump.",
+   "url": "https://www.novinky.cz/clanek/zahranicni-amerika-kuba-predstavovala-prime-ohrozeni-a-byla-zakladnou-pro-nepratele-usa-tvrdi-trump-40615767",
+   "date": "2026-12-28T15:03:48Z",
+   "sections": [
+    "Amerika",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615741",
+   "title": "Z okolí České Lípy má být trolejový ostrov, jediný v Česku",
+   "perex": "Liberecký kraj je jediným regionem v České republice, který nemá ani jeden kilometr elektrifikované železniční trati. O nelichotivé prvenství by teď mohl do několika let přijít. Správa železnic začala",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-liberecky-kraj-z-okoli-ceske-lipy-ma-byt-trolejovy-ostrov-jediny-v-cesku-40615741",
+   "date": "2026-12-28T15:00:00Z",
+   "sections": [
+    "Liberecký kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615761",
+   "title": "Hradbu Sovince podrazila obleva, památku čeká náročná oprava",
+   "perex": "Promáčená půda, zvětralá skála a chybějící spojení se sousední budovou. Kombinace těchto okolností vedla před Vánocemi ke zřícení části hradební zdi na hradě Sovinec v Jiříkově na Bruntálsku. Zřícená ",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-hradbu-sovince-podrazila-obleva-pamatku-ceka-narocna-oprava-40615761",
+   "date": "2026-12-28T14:51:58Z",
+   "sections": [
+    "Moravskoslezský kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615759",
+   "title": "Období povánočních slev začalo",
+   "perex": "V kamenných a internetových obchodech začaly povánoční výprodeje. Prodejci očekávají zájem o drobnou elektroniku nebo doplňky stravy typu protein a kreatin. Návštěvnost v kamenných obchodech po svátcí",
+   "url": "https://www.novinky.cz/clanek/ekonomika-obdobi-povanocnich-slev-zacalo-40615759",
+   "date": "2026-12-28T14:50:43Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615664",
+   "title": "Ministerstvo dopravy začíná připravovat severní obchvat Varů. Ulevit má přetíženému průtahu",
+   "perex": "Severní obchvat Karlových Varů, který má odvést tranzitní dopravu mimo nejvytíženější části města, se posouvá do další fáze. Centrální komise ministerstva dopravy schválila jeho zařazení do přípravy. ",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-karlovarsky-kraj-ministerstvo-dopravy-zacina-pripravovat-severni-obchvat-varu-ulevit-ma-pretizenemu-prutahu-40615664",
+   "date": "2026-12-28T14:50:27Z",
+   "sections": [
+    "Karlovarský kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615733",
+   "title": "Stavba jihovýchodního obchvatu Pardubic začala, ten jihozápadní je v patové situaci",
+   "perex": "Jihovýchodnímu obchvatu Pardubic stojí v cestě skládka nebezpečného odpadu. Právě jejím odtěžením stavbaři zahájí práce na tříkilometrovém úseku, který spojí Dražkovice s Černou za Bory a odvede z měs",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-pardubicky-kraj-stavba-jihovychodniho-obchvatu-pardubic-zacala-ten-jihozapadni-je-v-patove-situaci-40615733",
+   "date": "2026-12-28T14:48:44Z",
+   "sections": [
+    "Pardubický kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40614112",
+   "title": "AI našla podezřelá data ve stovkách studií. I v práci nobelisty",
+   "perex": "S nástupem umělé inteligence se vědci obávali jejího nadměrného využívání při falšování vědeckých dat. Jak se ale ukazuje, nemusí jen škodit. Aktuálně vědcům pomáhá hledat podezřelé hodnoty a údaje v ",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-ai-nasla-podezrela-data-ve-stovkach-studii-i-v-praci-nobelisty-40614112",
+   "date": "2026-12-28T14:47:00Z",
+   "sections": [
+    "AI",
+    "Internet a PC",
+    "Věda a školy",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615724",
+   "title": "Výměna čerpadla chladicího systému na ISS pokračuje, astronauti ji dokončí při dalším výstupu",
+   "perex": "Anil Menon z amerického Národního úřadu pro letectví a vesmír (NASA) a Joshua Kutryk z Kanadské kosmické agentury (CSA) se v neděli vydali na druhý výstup do volného prostoru v rámci série prací, jeji",
+   "url": "https://www.novinky.cz/clanek/veda-skoly-vymena-cerpadla-chladiciho-systemu-na-iss-pokracuje-astronauti-ji-dokonci-pri-dalsim-vystupu-40615724",
+   "date": "2026-12-28T14:28:45Z",
+   "sections": [
+    "Věda a školy"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615755",
+   "title": "Kuba po amerických úderech přerušila diplomatické vztahy s USA",
+   "perex": "Kuba po amerických úderech přerušuje diplomatické vztahy se Spojenými státy. V pondělí to oznámil kubánský ministr zahraničních věcí Bruno Rodríguez na síti X.",
+   "url": "https://www.novinky.cz/clanek/zahranicni-amerika-kuba-po-americkych-uderech-prerusila-diplomaticke-vztahy-s-usa-40615755",
+   "date": "2026-12-28T14:15:25Z",
+   "sections": [
+    "Amerika",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615685",
+   "title": "Čas natankovat. Regulace cen u pump končí, zdraží hlavně nafta",
+   "perex": "Řidiči mají poslední čtyři dny na to, natankovat do aut za aktuální příhodnější ceny. Vláda totiž od Nového roku ruší jejich regulaci, a tak paliva v pátek zdraží. Týká se to hlavně nafty, jejíž cena ",
+   "url": "https://www.novinky.cz/clanek/ekonomika-cas-natankovat-regulace-cen-u-pump-konci-zdrazi-hlavne-nafta-40615685",
+   "date": "2026-12-28T14:03:49Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615731",
+   "title": "Mladý řidič na Strakonicku srazil při předjíždění cyklistu. Ten na místě zemřel",
+   "perex": "Tragicky skončila v pondělí před 13. hodinou havárie u Katovic na Strakonicku. Řidič škodovky tam podle prvních informací předjížděl kolonu automobilů a srazil cyklistu. Ten na místě zemřel. O nehodě ",
+   "url": "https://www.novinky.cz/clanek/krimi-mlady-ridic-na-strakonicku-srazil-pri-predjizdeni-cyklistu-ten-na-miste-zemrel-40615731",
+   "date": "2026-12-28T14:01:31Z",
+   "sections": [
+    "Krimi",
+    "Stalo se",
+    "Jihočeský kraj"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615746",
+   "title": "V nemocnici ve Znojmě porodila dvanáctiletá dívka",
+   "perex": "V Nemocnici ve Znojmě porodila před Vánocemi dvanáctiletá dívka. Případem se zabývají policisté na Vysočině, odkud rodička zřejmě pochází. Vzhledem k věku ale nic bližšího policie ani nemocnice sdělov",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-v-nemocnici-ve-znojme-porodila-dvanactileta-divka-40615746",
+   "date": "2026-12-28T13:59:52Z",
+   "sections": [
+    "Jihomoravský kraj",
+    "Domácí",
+    "Stalo se",
+    "Kraj Vysočina"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615554",
+   "title": "ZMĚNY 2027: Mzdy, ceny i dávky. Co se v příštím roce mění ve financích",
+   "perex": "Rok 2027 přinese řadu změn, které se dotknou peněženek domácností, zaměstnanců i důchodců. Co všechno bude od nového roku jinak? Přinášíme přehled nejdůležitějších ekonomických změn na jednom místě.",
+   "url": "https://www.novinky.cz/clanek/ekonomika-zmeny-rok-2027-co-se-meni-platy-minimalni-mzda-dane-davky-podpora-ceny-elektriny-plynu-40615554",
+   "date": "2026-12-28T13:48:07Z",
+   "sections": [
+    "Ekonomika"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615744",
+   "title": "Výborně! Tleskáme! Prezidenti Argentiny a Kolumbie úder na Kubu přivítali",
+   "perex": "Zatímco řada zemí včetně západních států americké údery na Kubu kritizuje, nebo se vyjadřuje rezervovaně, dva pravicoví lídři latinskoamerických zemí neskrývají své nadšení. Souhlasné příspěvky na soc",
+   "url": "https://www.novinky.cz/clanek/zahranicni-amerika-vyborne-tleskame-prezidenti-argentiny-a-kolumbie-uder-na-kubu-privitali-40615744",
+   "date": "2026-12-28T13:43:30Z",
+   "sections": [
+    "Amerika",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40615593",
    "title": "V Česku je už rok možné podmíněné autonomní řízení, nikdo jej ale nenabízí",
    "perex": "V Česku již téměř rok platí možnost využívat v autech autonomní řízení úrovně L3, kdy vůz dokáže v přesně vymezených situacích řídit i sledovat provoz sám bez asistence řidiče. Auto s tímto systémem t",
@@ -334,354 +678,6 @@
     "Olomoucký kraj",
     "Domácí",
     "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615369",
-   "title": "Seniorů přibývá, chybí geriatři. Už příští rok mají pomoci dotace",
-   "perex": "V roce 2025 žilo v Česku 2,26 milionů lidí starších 65 let, za deset let jich má být podle Českého statistického úřadu o 215 tisíc víc. To bude znamenat obrovskou zátěž pro zdravotnictví, které se ale",
-   "url": "https://www.novinky.cz/clanek/domaci-senioru-pribyva-chybi-geriatri-uz-pristi-rok-maji-pomoci-dotace-40615369",
-   "date": "2026-12-27T20:30:00Z",
-   "sections": [
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615583",
-   "title": "Saičić ovládl srbské prezidentské volby",
-   "perex": "Radomir Saičić, kandidát Studentské kandidátky, v neděli s velkým náskokem zvítězil v srbských prezidentských volbách. Podle dílčích výsledků získal tento 65letý profesor chemie z Bělehradu 83,7 proce",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-saicic-miri-k-vitezstvi-40615583",
-   "date": "2026-12-27T20:20:37Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615581",
-   "title": "Při čelní srážce aut v Netolicích se zranilo šest lidí, z toho tři děti",
-   "perex": "Všechny složky integrovaného záchranného systému zasahovaly v neděli odpoledne ve Vodňanské ulici v Netolicích. Při srážce dvou osobních vozidel utrpělo zranění celkem šest lidí, včetně tří dětí.",
-   "url": "https://www.novinky.cz/clanek/krimi-pri-celni-srazce-aut-v-netolicich-se-zranilo-sest-lidi-z-toho-tri-deti-40615581",
-   "date": "2026-12-27T19:25:21Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Jihočeský kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615137",
-   "title": "Rusové sázejí na drony. Každá skupina sil má elitní dronovou jednotku Rubikonu",
-   "perex": "Nejen Ukrajina, ale také Rusko ve vzájemné válce využívá stále více drony všech typů. Každá ruská skupina sil na ukrajinské frontě má nyní nejméně jeden oddíl, v němž působí příslušníci ruského středi",
-   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusove-sazeji-na-drony-kazda-skupina-sil-ma-elitni-dronovou-jednotku-rubikonu-40615137",
-   "date": "2026-12-27T19:20:17Z",
-   "sections": [
-    "Válka na Ukrajině",
-    "Stalo se",
-    "Evropa",
-    "Zahraniční"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615572",
-   "title": "Turecko zpřísnilo ochranu vůdce Hamásu. Bojí se atentátu",
-   "perex": "Turecko v posledních týdnech působení izraelského premiéra Benjamina Netanjahua ve funkci umístilo šéfa teroristického hnutí Hamás Chalíla al-Hajju pod přísnou bezpečnostní ochranu a omezilo jeho komu",
-   "url": "https://www.novinky.cz/clanek/zahranicni-turecko-zprisnilo-ochranu-vudce-hamasu-boji-se-atentatu-40615572",
-   "date": "2026-12-27T17:51:28Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615531",
-   "title": "Vzácný výtisk Tolkienova Hobita se prodal za více než 150 tisíc",
-   "perex": "V londýnském charitativním obchodě se objevil vzácný výtisk slavné knihy Hobit od Johna Ronalda Reuela Tolkiena, který na první pohled působil poněkud omšele. Na konci roku se však v aukci prodal za 5",
-   "url": "https://www.novinky.cz/clanek/koktejl-vzacny-vytisk-tolkienova-hobita-se-prodal-za-vice-nez-150-tisic-40615531",
-   "date": "2026-12-27T17:30:00Z",
-   "sections": [
-    "Koktejl"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615541",
-   "title": "Systém parkování v Brně je opět v provozu",
-   "perex": "Od nedělního poledne je po bezmála pěti dnech opět plně v provozu parkovací systém v Brně. Jinými slovy již řádně fungují všechny parkovací automaty. Zástupci města o tom informovali na svém facebooko",
-   "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-system-parkovani-v-brne-je-opet-v-provozu-40615541",
-   "date": "2026-12-27T16:44:27Z",
-   "sections": [
-    "Jihomoravský kraj",
-    "Stalo se",
-    "Domácí"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615556",
-   "title": "Tragédie před koncertem rappera Tiakoly v Kamerunu. V tlačenici zemřelo nejméně 21 lidí",
-   "perex": "Při tlačenici v kamerunském Yaoundé zahynulo nejméně 21 lidí a dalších 31 je zraněných. Informovala o tom agentura Reuters s odvoláním na místní úřady. Neštěstí se stalo v sobotu pozdě večer, když fan",
-   "url": "https://www.novinky.cz/clanek/zahranicni-tragedie-pred-koncertem-rappera-tiakoly-v-kamerunu-v-tlacenici-zemrelo-nejmene-21-lidi-40615556",
-   "date": "2026-12-27T16:33:33Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se",
-    "Kultura"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615553",
-   "title": "Dron, který se zřítil v Polsku, nesl nálož. Při dopadu explodoval",
-   "perex": "Dron, který v sobotu večer narušil polský vzdušný prostor a následně havaroval v Lublinském vojvodství, nesl výbušnou hlavici a při dopadu explodoval. Podle vyšetřovatelů se pravděpodobně jednalo o ru",
-   "url": "https://www.novinky.cz/clanek/zahranicni-dron-ktery-se-zritil-v-polsku-nesl-naloz-pri-dopadu-explodoval-40615553",
-   "date": "2026-12-27T16:08:57Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615538",
-   "title": "PŘEHLEDNĚ: USA stahují síly ke Kubě. Co víme o možné vojenské akci",
-   "perex": "Spekulace o možné americké akci proti Kubě v posledních týdnech opět nabírají na intenzitě. Přispívají k tomu známky narůstající vojenské aktivity Spojených států v regionu i varovné výroky představit",
-   "url": "https://www.novinky.cz/clanek/zahranicni-prehledne-usa-stahuji-sily-ke-kube-co-vime-o-mozne-vojenske-akci-40615538",
-   "date": "2026-12-27T15:54:57Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se",
-    "Amerika"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615549",
-   "title": "J&T Banka čelí kyberútokům",
-   "perex": "J&T Banka v posledních dnech čelí kybernetickým útokům. Dočasně proto jako mimořádné bezpečnostní opatření omezila dostupnost internetového a mobilního bankovnictví a zpracování transakcí. Týká se to ",
-   "url": "https://www.novinky.cz/clanek/ekonomika-j-t-bance-nefunguje-web-penta-bank-zase-internetove-bankovnictvi-40615549",
-   "date": "2026-12-27T15:34:55Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se",
-    "Internet a PC"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615548",
-   "title": "Najdete Kima? Vůdce KLDR se objevil na obří hromadné fotografii",
-   "perex": "Zatímco se diktátorova dcera Kim Ču-e věnovala lyžování, její otec Kim Čong-un se nechal hlavně fotit. V nedávno otevřeném lyžařském středisku v severokorejském Samdžijonu tak patrně vznikla jedna z n",
-   "url": "https://www.novinky.cz/clanek/zahranicni-kim-cong-un-se-objevil-na-obrovske-hromadne-fotografii-40615548",
-   "date": "2026-12-27T15:16:09Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615530",
-   "title": "Veterinární univerzitě se podařilo zachránit koně, který měl mizivé šance na přežití",
-   "perex": "Když se vědění lékařů spojí s neochvějnou vírou chovatelů a přidá se k tomu trocha štěstí, může se povést zázrak. Přesně to se podařilo těsně před Vánoci na brněnské Veterinární univerzitě (VETUNI). M",
-   "url": "https://www.novinky.cz/clanek/stalo-se-veterinarni-univerzite-se-podarilo-zachranit-kone-ktery-mel-mizive-sance-na-preziti-40615530",
-   "date": "2026-12-27T15:06:00Z",
-   "sections": [
-    "Stalo se",
-    "Jihomoravský kraj",
-    "Koktejl"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615546",
-   "title": "Ukrajinské vánoční bingo. Cíl v Rusku zasáhli poprvé výhradně vlastními raketami",
-   "perex": "Prezident Volodymyr Zelenskyj v neděli oznámil, že ukrajinské síly poprvé zasáhly cíl na ruském území výhradně díky ukrajinským raketovým a balistickým schopnostem. K útoku na závod Electrodetal v Brj",
-   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-poprve-jen-vlastnimi-raketami-ukrajina-poslala-na-cil-v-rusku-hned-ctyri-typy-najednou-40615546",
-   "date": "2026-12-27T15:01:03Z",
-   "sections": [
-    "Válka na Ukrajině",
-    "Stalo se",
-    "Zahraniční"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615539",
-   "title": "Útočník napadl nožem nezletilého chlapce na Litoměřicku",
-   "perex": "Ústečtí krajští kriminalisté se zabývají násilným trestným činem, ke kterému došlo v sobotu večer v obci na Litoměřicku. Nezletilý chlapec byl po napadení nožem převezen do nemocnice v Ústí nad Labem.",
-   "url": "https://www.novinky.cz/clanek/krimi-na-litomericku-napadl-utocnik-nozem-nezletileho-chlapce-policie-ho-zadrzela-40615539",
-   "date": "2026-12-27T14:59:57Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Ústecký kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615528",
-   "title": "Fico: Válka na Ukrajině neskončí, dokud bude vyhrávat byznys",
-   "perex": "Slovenský premiér Robert Fico (Směr) tvrdí, že pokračování války na Ukrajině souvisí s ekonomickými a mocenskými zájmy některých evropských zemí. Jmenoval přitom Německo a Francii.",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-valka-na-ukrajine-neskonci-dokud-bude-vyhravat-byznys-40615528",
-   "date": "2026-12-27T14:50:57Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614466",
-   "title": "V Benátkách se přemnožili potkani. Může za to systém, který chrání město před záplavami",
-   "perex": "V italských Benátkách se nebývale přemnožili potkani, což je podle expertů nečekaný důsledek využívání systému MOSE, kovových pohyblivých vrat na dně moře, která chrání město před záplavami způsobeným",
-   "url": "https://www.novinky.cz/clanek/koktejl-v-benatkach-se-premnozili-potkani-muze-za-to-system-ktery-chrani-mesto-pred-zaplavami-40614466",
-   "date": "2026-12-27T14:15:00Z",
-   "sections": [
-    "Koktejl"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615543",
-   "title": "Je mezi námi chemie, řekl Putin o vztahu s Trumpem",
-   "perex": "Ruský prezident Vladimir Putin prohlásil, že mezi ním a americkým prezidentem Donaldem Trumpem panuje určitá chemie a že svému protějšku důvěřuje. Šéf Kremlu se v rozhovoru zveřejněném v neděli rozpov",
-   "url": "https://www.novinky.cz/clanek/zahranicni-je-mezi-nami-chemie-rekl-putin-o-vztahu-s-trumpem-40615543",
-   "date": "2026-12-27T14:07:35Z",
-   "sections": [
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615533",
-   "title": "I neutrální Rakousko se musí připravit na válku, varuje kancléř",
-   "perex": "Rakousko se i přes svou vojenskou neutralitu musí připravit na případnou válku mezi Ruskem a Evropskou unií a posílit svou obranyschopnost. Prohlásil to tamní spolkový kancléř Christian Stocker z lido",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-i-neutralni-rakousko-se-musi-pripravit-na-valku-varuje-kancler-40615533",
-   "date": "2026-12-27T13:38:58Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40613751",
-   "title": "2026: Deset přeložených knih roku, které stojí za to číst",
-   "perex": "Může jít o sebelepší literární počin, ale pokud se v zahraničí nedostane do rukou zdatného překladatele, čtenářská radost z něj je poloviční. To naštěstí neplatí pro deset letos vydaných knih, které j",
-   "url": "https://www.novinky.cz/clanek/kultura-knihy-deset-prekladovych-knih-roku-2026-ktere-stoji-za-to-cist-40613751",
-   "date": "2026-12-27T13:31:00Z",
-   "sections": [
-    "Knihy",
-    "Kultura"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615535",
-   "title": "Uprchlému vězni se na trzích v Brně udělalo zle. Přivolal si záchranku a skončil za mřížemi",
-   "perex": "Kvůli zdravotním potížím se vrátil za mříže uprchlý vězeň, který na Boží hod vyrazil na Zelný trh v centru Brna. Udělalo se mu tam tak špatně, že si musel přivolat záchranku. Do věznice se však vrátit",
-   "url": "https://www.novinky.cz/clanek/krimi-uprchlemu-vezni-se-na-trzich-v-brne-udelalo-zle-privolal-si-zachranku-a-skoncil-za-mrizemi-40615535",
-   "date": "2026-12-27T13:07:26Z",
-   "sections": [
-    "Krimi",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615536",
-   "title": "Řidič audi přejel na Plzeňsku do protisměru, naboural policisty a utekl",
-   "perex": "Všechny složky integrovaného záchranného systému zasahovaly v neděli odpoledne v Plzeňské ulici ve Vejprnicích. Řidič Audi A8 tam přejel do protisměru a naboural policejní VW Transporter. Čtyři lidé u",
-   "url": "https://www.novinky.cz/clanek/krimi-ridic-audi-prejel-na-plzensku-do-protismeru-naboural-policejni-vuz-a-utekl-40615536",
-   "date": "2026-12-27T12:42:41Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Plzeňský kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615195",
-   "title": "Zdeněk Kopal: Čech, který pomáhal mapovat cestu na Měsíc",
-   "perex": "Když se Spojené státy na konci 50. let začaly připravovat na vyslání člověka na Měsíc, narazily na zásadní problém: jeho povrch nebyl zmapován dostatečně podrobně pro plánování pilotovaných přistání. ",
-   "url": "https://www.novinky.cz/clanek/veda-skoly-zdenek-kopal-cech-ktery-pomahal-mapovat-cestu-na-mesic-40615195",
-   "date": "2026-12-27T12:26:00Z",
-   "sections": [
-    "Věda a školy",
-    "Historie"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615532",
-   "title": "Fico míří do Moskvy. Vládní speciál se vyhnul Polsku i Pobaltí",
-   "perex": "Slovenský premiér Robert Fico míří do Moskvy, informoval slovenský Denník N s odkazem na své diplomatické zdroje. Předseda opozičního hnutí Progresivní Slovensko (PS) Michal Šimečka uvedl, že se má pr",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-se-v-pondeli-chysta-za-putinem-do-moskvy-tvrdi-slovenska-opozice-40615532",
-   "date": "2026-12-27T12:25:37Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615529",
-   "title": "Policisté se samopaly zasahovali v Thomayerově nemocnici v Praze kvůli výhrůžce, zadrželi podezřelého",
-   "perex": "Policejní hlídky v neděli odpoledne zasahovaly v areálu Fakultní Thomayerovy nemocnice v Praze, kde prověřovaly podezření z vyhrožování personálu. Podezřelého se jim nakonec podařilo zadržet. Nemocnic",
-   "url": "https://www.novinky.cz/clanek/krimi-policiste-se-samopaly-zasahuji-v-thomayerove-nemocnici-v-praze-kvuli-vyhruzce-40615529",
-   "date": "2026-12-27T12:00:05Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Hlavní město Praha"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615527",
-   "title": "Na Slovensku zaútočila medvědice. Napadený muž ji zastřelil",
-   "perex": "U obce Divín v okrese Lučenec na středním Slovensku zaútočila v neděli medvědice na člověka. Napadený muž ji v sebeobraně zastřelil ze vzdálenosti čtyř metrů. Podle úřadů je muž v pořádku. K incidentu",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-na-slovensku-zautocila-medvedice-na-muze-ktery-ji-v-sebeobrane-zastrelil-40615527",
-   "date": "2026-12-27T11:30:17Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40612012",
-   "title": "Marie Vraná Růžička: Luxus jsem vyměnila za holínky a práci na statku",
-   "perex": "Hned po škole se pustila do podnikání a dosáhla hojnosti. Měla šťastné manželství, pět dětí. Pak se kvůli pandemii vše zavřelo a Marie Vraná Růžička zjistila, že jí chybí to nejdůležitější – svoboda. ",
-   "url": "https://www.novinky.cz/clanek/lifestyle-osobnosti-marie-vrana-ruzicka-luxus-jsem-vymenila-za-holinky-a-praci-na-statku-40612012",
-   "date": "2026-12-27T11:25:00Z",
-   "sections": [
-    "Osobnosti",
-    "Lifestyle"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615525",
-   "title": "Uzavření mostu v Berouně o dva roky dříve. Řidiči se bojí dopravního kolapsu",
-   "perex": "Řidiče v Berouně čekají dopravní komplikace už v roce 2027. Oprava mostu T. G. Masaryka přes Berounku má začít o dva roky dříve, než se původně plánovalo. Důvodem je zhoršující se stav jeho nosné kons",
-   "url": "https://www.novinky.cz/clanek/domaci-zpravy-stredocesky-kraj-uzavreni-mostu-v-beroune-o-dva-roky-drive-ridici-se-boji-dopravniho-kolapsu-40615525",
-   "date": "2026-12-27T10:59:48Z",
-   "sections": [
-    "Středočeský kraj",
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615526",
-   "title": "Kimova dcera brázdila sjezdovku na luxusních švýcarských lyžích",
-   "perex": "Dcera severokorejského vůdce Kim Čong-una se znovu předvedla jako lyžařka. Státní média zachytila Kim Ču-e  na sjezdovce nově otevřeného lyžařského střediska v Samdžijonu, nedaleko čínských hranic, kt",
-   "url": "https://www.novinky.cz/clanek/zahranicni-svet-kimova-dcera-brazdila-sjezdovku-na-luxusnich-svycarskych-lyzich-40615526",
-   "date": "2026-12-27T10:55:05Z",
-   "sections": [
-    "Svět",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615523",
-   "title": "Požár zničil opuštěnou budovu v Praze, tři zranění",
-   "perex": "Rozsáhlý požár opuštěné budovy likvidovali hasiči v pražské Libni. Záchranáři na místě ošetřili tři zraněné. Příčinu zjišťují vyšetřovatelé.",
-   "url": "https://www.novinky.cz/clanek/krimi-pozar-znicil-opustenou-budovu-v-praze-tri-zraneni-40615523",
-   "date": "2026-12-27T09:59:39Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Hlavní město Praha"
    ]
   }
  ]
