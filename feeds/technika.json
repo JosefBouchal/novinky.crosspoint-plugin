@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40614807",
+   "title": "Kdo zaplatí daně za práci robotů? Evropa hledá odpověď",
+   "perex": "Když lidi v práci nahradí umělá inteligence, přijde stát o daně a odvody z jejich mezd. Evropu by to podle daňových odborníků mohlo zasáhnout citelně, protože na zdanění práce stojí velká část rozpočt",
+   "url": "https://www.novinky.cz/clanek/ekonomika-kdo-zaplati-dane-za-praci-robotu-evropa-hleda-odpoved-40614807",
+   "date": "2026-12-29T17:33:16Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se",
+    "Internet a PC"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615994",
+   "title": "Česká spořitelna stále řeší problémy s platbami. Termín nápravy nezveřejnila",
+   "perex": "Omezení plateb z účtu přes online platební brány trvá u České spořitelny i v úterý. O problémech, které banka řeší přinejmenším od pondělního večera, již Novinky informovaly. Mluvčí spořitelny Filip H",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ceska-sporitelna-stale-resi-problemy-s-platbami-termin-napravy-nezverejnila-40615994",
+   "date": "2026-12-29T16:35:05Z",
+   "sections": [
+    "Bezpečnost",
+    "Internet a PC",
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615958",
+   "title": "Jmelí má rekordní genom. Je třicetkrát větší než lidský",
+   "perex": "Evropské jmelí bílé se díky svému mimořádně velkému genomu zapsalo do Guinnessovy knihy rekordů. Vědcům se podařilo sekvenovat a sestavit v chromozomovém měřítku jeho genetickou informaci o velikosti ",
+   "url": "https://www.novinky.cz/clanek/veda-skoly-jmeli-ma-rekordni-genom-je-tricetkrat-vetsi-nez-lidsky-40615958",
+   "date": "2026-12-29T15:31:25Z",
+   "sections": [
+    "Věda a školy"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615986",
+   "title": "Útočník o Vánocích pronikl do Googlu. Ukradl kód umělé inteligence",
+   "perex": "Vánoční svátky využil útočník k průniku do zázemí umělé inteligence Googlu. Ze samostatného testovacího prostředí odcizil kopie kódu dvou modelů Gemini. Technologický gigant incident potvrdil v úterý.",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-utocnik-pronikl-do-googlu-40615986",
+   "date": "2026-12-29T15:23:11Z",
+   "sections": [
+    "AI",
+    "Internet a PC",
+    "Bezpečnost",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40615876",
    "title": "Banky, Zásilkovna i Orlen. Hackeři si podávají jeden cíl za druhým",
    "perex": "Ukradené peníze, ohrožené osobní údaje i odstavené služby. Závěr roku přinesl sérii kybernetických incidentů, které zasáhly banky, prodejce vstupenek, dopravce i energetiku. Bezpečnostní experti přito",
