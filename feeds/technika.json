@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40616194",
+   "title": "Hackeři ukradli desítkám finančních firem data klientů. Ti se to dozvídají až po měsících",
+   "perex": "Útok na jediného dodavatele IT služeb zasáhl podle agentury Reuters přibližně tři desítky finančních společností působících v Itálii. Útočníci odcizili osobní údaje jejich klientů, kteří se o incident",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-hackeri-ukradli-desitkam-financnich-firem-data-klientu-ti-se-to-dozvidaji-az-po-mesicich-40616194",
+   "date": "2026-12-30T20:09:15Z",
+   "sections": [
+    "Bezpečnost",
+    "Internet a PC",
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616193",
+   "title": "Po Googlu také Anthropic. Hackeři útočí na tvůrce umělé inteligence",
+   "perex": "Terčem hackerů nebyl jen Google. Pokusy o průnik do svých systémů zaznamenala také společnost Anthropic, která vyvíjí umělou inteligenci Claude. Podle zdroje agentury Reuters je ale dokázala odrazit a",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-po-googlu-take-anthropic-hackeri-utoci-na-tvurce-umele-inteligence-40616193",
+   "date": "2026-12-30T19:40:46Z",
+   "sections": [
+    "Bezpečnost",
+    "Internet a PC",
+    "AI",
+    "Amerika",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40612772",
    "title": "Dívka na školním notebooku řešila sebevraždu. Týdny si toho nikdo nevšiml",
    "perex": "Třináctiletá americká dívka ze Severní Karolíny několik měsíců využívala umělou inteligenci Gemini na školním notebooku k rozhovorům o depresi, vyhledávání informací o sebevraždě a přípravě vlastního ",
