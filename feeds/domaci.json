@@ -1,6 +1,73 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40616364",
+   "title": "DOKUMENT: Novoroční projev prezidenta Petra Pavla",
+   "perex": "Prezident Petr Pavel v pátek pronesl novoroční projev. Zdůraznil v něm, že by za naši dnešní spotřebu neměly splácet dluhy budoucí generace a že Česko letos bude muset řešit rozpočtové schodky a rozho",
+   "url": "https://www.novinky.cz/clanek/domaci-dokument-novorocni-projev-prezidenta-petra-pavla-40616364",
+   "date": "2027-01-01T12:32:29Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616363",
+   "title": "Česko zasáhne velmi silný vítr. Meteorologové zpřísnili výstrahu",
+   "perex": "Na Nový rok a v první polovině víkendu zasáhne Českou republiku velmi silný vítr. Od pátečního večera může místy dosahovat v nárazech rychlosti kolem 90 km/h, na horách i přes 110 km/h. Český hydromet",
+   "url": "https://www.novinky.cz/clanek/pocasi-cesko-zasahne-velmi-silny-vitr-meteorologove-zprisnili-vystrahu-40616363",
+   "date": "2027-01-01T12:29:33Z",
+   "sections": [
+    "Počasí",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616018",
+   "title": "FOTO: Prezident musel narychlo měnit místo natáčení novoročního projevu",
+   "perex": "Petr Pavel přednesl svůj čtvrtý novoroční projev, a znovu ho zkomplikovalo počasí. Zatímco vloni se štáb i prezident republiky popasovali s mrazem, letošní natáčení v exteriéru zhatila mlha. Náhradní,",
+   "url": "https://www.novinky.cz/clanek/domaci-foto-prezident-musel-narychlo-menit-misto-nataceni-novorocniho-projevu-40616018",
+   "date": "2027-01-01T12:16:48Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616248",
+   "title": "Dluhy za dnešní spotřebu nemají splácet děti, řekl Pavel v novoročním projevu",
+   "perex": "Účet za dnešní spotřebu by neměly platit naše děti. Řekl to prezident Petr Pavel v pátečním novoročním projevu, v němž vyzval k mezigenerační solidaritě. Česko podle něj letos bude muset řešit rozpočt",
+   "url": "https://www.novinky.cz/clanek/domaci-novorocni-projev-prezidenta-petra-pavla-40616248",
+   "date": "2027-01-01T11:51:35Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616361",
+   "title": "Turek vyzval prezidenta, aby se mu omluvil",
+   "perex": "Poslanec Filip Turek (Motoristé) varoval v pátek na Facebooku prezidenta Petra Pavla i novináře, že za křivé obvinění může hrozit vězení. Odmítl přitom, že by deset let podnikal bez oprávnění. I tím p",
+   "url": "https://www.novinky.cz/clanek/domaci-turek-vyzval-prezidenta-aby-se-mu-omluvil-40616361",
+   "date": "2027-01-01T11:47:18Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616340",
+   "title": "Okamura v novoročním projevu vyzval k přímé demokracii a popřál „mírový rok“",
+   "perex": "Předseda Sněmovny Tomio Okamura (SPD) věnoval novoroční projev hlavně přímé demokracii. Podle něj by lidé měli mít možnost v hlasování rušit zákony a odvolávat politiky. Čechům také popřál „mírový rok",
+   "url": "https://www.novinky.cz/clanek/domaci-okamura-v-novorocnim-projevu-vyzval-k-prime-demokracii-a-popral-mirovy-rok-40616340",
+   "date": "2027-01-01T08:57:43Z",
+   "sections": [
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40616328",
    "title": "V centru Prahy čekalo na příchod roku 2027 tisíce lidí",
    "perex": "V centru Prahy se ve čtvrtek večer připravovaly na příchod roku 2027 tisíce lidí, mezi kterými převažovali zahraniční turisté. Zaplnilo se Staroměstské náměstí, větší množství lidí než v minulém roce ",
@@ -618,79 +685,6 @@
    "date": "2026-12-25T17:20:57Z",
    "sections": [
     "Moravskoslezský kraj",
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615056",
-   "title": "Rezavý betlém v Novém Městě doplnil ponocný, jeho podobu navrhly děti",
-   "perex": "Je to jedno z mála měst, kde není centrum o Vánocích přeplněné svítícími dekoracemi. Nové Město na Moravě jde proti proudu – už loni zaujalo nezvykle pojatým betlémem z rezavého cortenového plechu, kt",
-   "url": "https://www.novinky.cz/clanek/domaci-zpravy-kraj-vysocina-rezavy-betlem-v-novem-meste-doplnil-ponocny-jeho-podobu-navrhly-deti-40615056",
-   "date": "2026-12-25T15:51:56Z",
-   "sections": [
-    "Kraj Vysočina",
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615460",
-   "title": "Modrý paprsek ze žižkovské věže zhasl",
-   "perex": "Ještě ve středu chtěl provozovatel žižkovské televizní věže vypínat laser jen za mlhy a nízké oblačnosti. Na Boží hod už potvrdil, že po dohodě s radnicí Prahy 3 paprsek vypnul. Přes Vánoce zůstane zh",
-   "url": "https://www.novinky.cz/clanek/domaci-modry-paprsek-ze-zizkovske-veze-po-stiznostech-prazanu-zhasl-40615460",
-   "date": "2026-12-25T15:37:54Z",
-   "sections": [
-    "Hlavní město Praha",
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615454",
-   "title": "Nemohu jen bezmocně přihlížet. Maminka nemocného dvouletého Jiříčka shání 98 milionů na léčbu v USA",
-   "perex": "V březnu budou Jiříčkovi tři roky. Má Duchennovu svalovou dystrofii, která mu postupně bere sílu. Genovou terapii může v USA podstoupit nejdříve ve čtyřech letech. Jeho maminka Petra Kollárová chce na",
-   "url": "https://www.novinky.cz/clanek/domaci-nemohu-jen-bezmocne-prihlizet-maminka-nemocneho-dvouleteho-jiricka-shani-98-milionu-na-lecbu-v-usa-40615454",
-   "date": "2026-12-25T14:11:14Z",
-   "sections": [
-    "Domácí",
-    "Stalo se",
-    "Zdraví",
-    "Lifestyle"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615453",
-   "title": "Místo zastupitelů usedli ke stolům na brněnské radnici lidé bez domova",
-   "perex": "Na vánoční oběd pro lidi bez domova a další potřebné dorazilo na Boží hod přes 230 hostů. Radnice městské části Brno-střed akci uspořádala ve spolupráci s křesťanskou komunitou Sant’Egidio již posedmé",
-   "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-misto-zastupitelu-usedli-ke-stolum-na-brnenske-radnici-lide-bez-domova-40615453",
-   "date": "2026-12-25T13:59:06Z",
-   "sections": [
-    "Jihomoravský kraj",
-    "Domácí",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615165",
-   "title": "Třetina Čechů si přijde osamělá. Nejvíc věková kategorie, která překvapila",
-   "perex": "Třetina lidí v Česku se cítí osaměle. Možná trochu nečekaně to nejsou častěji senioři, ale naopak mladí lidé do 30 let. Z šetření agentury STEM navíc plyne, že jejich počet v posledních letech stále n",
-   "url": "https://www.novinky.cz/clanek/domaci-tretina-cechu-si-prijde-osamela-nejvic-vekova-kategorie-ktera-prekvapila-40615165",
-   "date": "2026-12-25T13:27:42Z",
-   "sections": [
-    "Domácí",
-    "Stalo se",
-    "Lifestyle"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615323",
-   "title": "Sníh z natáčení Anděla Páně 2 mají na hradě v Ledči i po deseti letech",
-   "perex": "Je to už deset let, co pohádka Anděl Páně 2 trhala rekordy v kinech, kde ji viděl téměř 1 milion 300 tisíc diváků. Další miliony se každoročně o Vánocích příběhem anděla Petronela a čerta Uriáše baví ",
-   "url": "https://www.novinky.cz/clanek/domaci-zpravy-kraj-vysocina-snih-z-nataceni-andela-pane-2-maji-na-hrade-v-ledci-i-po-deseti-letech-40615323",
-   "date": "2026-12-25T13:23:31Z",
-   "sections": [
-    "Kraj Vysočina",
     "Domácí",
     "Stalo se"
    ]
