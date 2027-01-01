@@ -1,6 +1,52 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40616331",
+   "title": "V Riegrových sadech zemřel po zásahu pyrotechnikou muž",
+   "perex": "Policisté o silvestrovské noci vyjížděli do Riegrových sadů v Praze k mrtvému muži. Mluvčí záchranářů Gabriela Stejskalová České televizi potvrdila, že zemřel po zásahu pyrotechniky.",
+   "url": "https://www.novinky.cz/clanek/krimi-v-riegrovych-sadech-zemrel-muz-40616331",
+   "date": "2026-12-31T23:52:30Z",
+   "sections": [
+    "Krimi",
+    "Stalo se",
+    "Hlavní město Praha"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616330",
+   "title": "Na Národní třídě hořela fasáda domu. Zřejmě po zásahu pyrotechnikou",
+   "perex": "Pražští hasiči zasahovali u požáru fasády domu na Národní třídě v centru Prahy. Tramvajový provoz byl zastaven.",
+   "url": "https://www.novinky.cz/clanek/krimi-na-narodni-tride-hori-fasada-tramvaje-stoji-40616330",
+   "date": "2026-12-31T23:36:36Z",
+   "sections": [
+    "Krimi",
+    "Stalo se",
+    "Hlavní město Praha"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615875",
+   "title": "Čočka na Nový rok má přinést peníze. Co dalšího podle pověr zajistí štěstí a hojnost?",
+   "perex": "Nový rok není jen začátkem dalšího kalendářního období, ale také dnem, se kterým se od nepaměti pojí řada lidových tradic a pověr. Jednou z nejznámějších je konzumace čočky, která má podle našich před",
+   "url": "https://www.novinky.cz/clanek/lifestyle-cocka-na-novy-rok-ma-prinest-penize-co-dalsiho-podle-pover-zajisti-stesti-a-hojnost-40615875",
+   "date": "2026-12-31T23:32:00Z",
+   "sections": [
+    "Lifestyle"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616329",
+   "title": "Když se zdá, že někteří definitivně zešíleli. Zelenskyj se v novoročním projevu opřel do Trumpa",
+   "perex": "Ukrajinský prezident Volodymyr Zelenskyj v novoročním projevu prohlásil, že Ukrajina touží po míru, ale k jeho dosažení musí být ještě silnější, protože síla přináší klid. Ukrajinu, která se pátým rok",
+   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-kdyz-se-zda-ze-nekteri-definitivne-zesileli-zelenskyj-se-v-novorocnim-projevu-oprel-do-trumpa-40616329",
+   "date": "2026-12-31T23:29:52Z",
+   "sections": [
+    "Válka na Ukrajině",
+    "Stalo se",
+    "Zahraniční"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40608696",
    "title": "AI operátoři, sociální sítě a další. Mají usnadnit život, ale často ho spíš zhoršují",
    "perex": "Chytré spotřebiče, donášky zboží až do domu, sociální sítě, umělá inteligence. To je jen krátký výčet vymožeností posledních let, které nám mají zlepšovat život. Alespoň si to myslíme. Jak se ale z mn",
@@ -14,7 +60,7 @@
   },
   {
    "id": "https://www.novinky.cz/clanek/40616328",
-   "title": "V centru Prahy čekají na příchod roku 2027 tisíce lidí",
+   "title": "V centru Prahy čekalo na příchod roku 2027 tisíce lidí",
    "perex": "V centru Prahy se ve čtvrtek večer připravovaly na příchod roku 2027 tisíce lidí, mezi kterými převažovali zahraniční turisté. Zaplnilo se Staroměstské náměstí, větší množství lidí než v minulém roce ",
    "url": "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-v-centru-prahy-cekaji-na-prichod-roku-2027-tisice-lidi-40616328",
    "date": "2026-12-31T22:47:51Z",
@@ -86,8 +132,8 @@
   },
   {
    "id": "https://www.novinky.cz/clanek/40616324",
-   "title": "Pyrotechnika odpálená v centru Prahy vysklila přes dvacet oken v několika podlažích",
-   "perex": "Pyrotechnika odpálená ve čtvrtek večer v Ostrovní ulici v centru Prahy vysklila okna v několika podlažích. Na místě zasahují hasiči a policisté.",
+   "title": "Pyrotechnika v centru Prahy vysklila přes dvacet oken. Podezřelého zachytily kamery",
+   "perex": "Pyrotechnika odpálená ve čtvrtek večer v Ostrovní ulici v centru Prahy vysklila okna v několika podlažích. Policie pátrá po podezřelém, kterého zachytily kamery.",
    "url": "https://www.novinky.cz/clanek/krimi-pyrotechnika-odpalena-v-centru-prahy-vysklila-okna-v-nekolika-podlazich-40616324",
    "date": "2026-12-31T20:27:17Z",
    "sections": [
@@ -636,52 +682,6 @@
    "date": "2026-12-31T09:22:44Z",
    "sections": [
     "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616226",
-   "title": "Vražda devítileté dívky v Maďarsku: Soused vešel do pokoje a Barbaru střelil do hlavy, popsal otec",
-   "perex": "Maďarský premiér Péter Magyar ve čtvrtek přerušil svou dovolenou v Alpách a odcestoval do obce Zalaszentbalázs, kde ve středu došlo k vraždě devítileté romské dívky. V obci je po činu posílená policej",
-   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-vrazda-devitilete-divky-v-madarsku-soused-vesel-do-pokoje-a-barbaru-strelil-do-hlavy-popsal-otec-40616226",
-   "date": "2026-12-31T09:22:10Z",
-   "sections": [
-    "Evropa",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615313",
-   "title": "Ochranáři v Moravském krasu uzavřeli kvůli netopýrům jeskyně Jáchymku a Lidomornu",
-   "perex": "Ochranáři v Moravském krasu na Blanensku dočasně uzavřeli kvůli netopýrům turisty oblíbené jeskyně Jáchymku u Adamova a Lidomornu pod hradem Holštejnem. Důvodem je to, že v nich hibernují kolonie neto",
-   "url": "https://www.novinky.cz/clanek/cestovani-ochranari-v-moravskem-krasu-uzavreli-kvuli-netopyrum-jeskyne-jachymku-a-lidomornu-40615313",
-   "date": "2026-12-31T09:19:00Z",
-   "sections": [
-    "Cestování",
-    "Jihomoravský kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616225",
-   "title": "Evropu zasáhne novoroční bouře Eric",
-   "perex": "Francouzští meteorologové ve středu pojmenovali bouři, která na začátku roku 2027 ovlivní počasí v řadě evropských zemí. Kvůli očekávanému silnému větru už ve Francii preventivně ruší vlakové spoje i ",
-   "url": "https://www.novinky.cz/clanek/pocasi-evropu-zasahne-novorocni-boure-eric-40616225",
-   "date": "2026-12-31T09:17:34Z",
-   "sections": [
-    "Počasí",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615855",
-   "title": "Kondici českých dětí prověřil stoj na jedné noze",
-   "perex": "Více než 7 hodin týdně sportuje ve volném čase 17 procent dětí ve věku mezi 9 a 15 lety. Naopak méně než hodinu týdně věnuje fyzickým aktivitám 12 procent. Nejvíce, více než třetina školáků, pak sport",
-   "url": "https://www.novinky.cz/clanek/domaci-kondici-ceskych-deti-proveril-stoj-na-jedne-noze-40615855",
-   "date": "2026-12-31T09:15:47Z",
-   "sections": [
-    "Domácí",
     "Stalo se"
    ]
   }
