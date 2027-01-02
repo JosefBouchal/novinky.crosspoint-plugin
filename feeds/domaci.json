@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40616403",
+   "title": "Silný vítr úřaduje. Problémy jsou v dopravě i v dodávkách proudu",
+   "perex": "Do Česka dorazilo větrné počasí. Hasiči hlásí stovky výjezdů, problémy jsou v dopravě i energetice. Silně fouká hlavně na horách, na Sněžce měl vítr v nárazech rychlost kolem 150 km/h.",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-zlinsky-kraj-silny-vitr-uraduje-problemy-jsou-v-doprave-i-v-dodavkach-proudu-40616403",
+   "date": "2027-01-02T06:45:59Z",
+   "sections": [
+    "Zlínský kraj",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615906",
+   "title": "Družstevní byty v Brně ještě nestojí, už jim ale rostou splátky",
+   "perex": "Na zahájení výstavby družstevních bytů na brněnském Kamenném vrchu se čekalo osm let. Mezitím jejich cena výrazně vzrostla a stovky zájemců z brněnského programu družstevního bydlení odešly. Od červen",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-druzstevni-byty-v-brne-jeste-nestoji-uz-jim-ale-rostou-splatky-40615906",
+   "date": "2027-01-02T04:22:11Z",
+   "sections": [
+    "Jihomoravský kraj",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40616399",
    "title": "Na východě Moravy padají pod náporem větru stromy, na některých místech nejde elektřina",
    "perex": "Zejména padající či polámané stromy na silnicích a výpadky dodávek elektrického proudu hlásí o novoročním večeru minimálně stovky domácností na Zlínsku a Vizovicku. Důvodem je silný vítr, před nímž va",
@@ -665,29 +689,6 @@
     "Domácí",
     "Stalo se",
     "Jihomoravský kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615109",
-   "title": "„My si to tu zadýcháme.“ Jsou rádi za pár metrů, topení ke štěstí nepotřebují",
-   "perex": "Spokojenost je relativní pojem. Někomu nestačí vila, někdo je rád za devět metrů čtverečních. Třeba Jola a Míra. Dva plzeňští bezdomovci, kteří mají to štěstí, že získali střechu nad hlavou. Díky char",
-   "url": "https://www.novinky.cz/clanek/domaci-my-si-to-tu-zadychame-jsou-radi-za-par-metru-topeni-ke-stesti-nepotrebuji-40615109",
-   "date": "2026-12-26T09:01:12Z",
-   "sections": [
-    "Domácí",
-    "Stalo se",
-    "Plzeňský kraj"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614508",
-   "title": "Stát se vzdává kontroly nad trhem, hodnotí odborníci zákaz kratomu",
-   "perex": "Úplný zákaz prodeje kratomu začne platit v polovině příštího roku. Premiér Andrej Babiš (ANO) a ministr zdravotnictví Adam Vojtěch (za ANO) si od tohoto kroku slibují větší ochranu dětí, odborníci vša",
-   "url": "https://www.novinky.cz/clanek/domaci-stat-se-vzdava-kontroly-nad-trhem-hodnoti-odbornici-zakaz-kratomu-40614508",
-   "date": "2026-12-26T07:53:17Z",
-   "sections": [
-    "Domácí",
-    "Stalo se"
    ]
   }
  ]
