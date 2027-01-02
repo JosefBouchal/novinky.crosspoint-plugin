@@ -1,6 +1,65 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40615835",
+   "title": "Češi chtějí prorazit mezi světovou elitou s chytrým šuplíkem",
+   "perex": "Do amerického Las Vegas se na veletrh CES pravidelně sjíždějí nejvýznamnější technologičtí výrobci z celého světa. Mezi tisícovkami zavedených i nových značek se letos pokusí prorazit také Češi z firm",
+   "url": "https://www.novinky.cz/clanek/internet-a-pc-mobil-ces-2027-cesi-chteji-prorazit-mezi-svetovou-elitou-s-chytrym-suplikem-40615835",
+   "date": "2027-01-01T23:38:00Z",
+   "sections": [
+    "Mobil",
+    "Internet a PC",
+    "Hardware",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616400",
+   "title": "USA a Izrael znovu útočí na Írán, ten zahájil odvetné údery",
+   "perex": "V Íránu bylo slyšet několik explozí, mimo jiné v hlavním městě Teheránu a v Mašhadu na severovýchodě země, informovaly v noci na sobotu agentury AFP a Reuters. Írán v odvetné reakci zahájil údery na I",
+   "url": "https://www.novinky.cz/clanek/zahranicni-v-iranu-byly-slyset-exploze-podle-medii-utoky-zahajily-usa-a-izrael-40616400",
+   "date": "2027-01-01T23:11:04Z",
+   "sections": [
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616399",
+   "title": "Na východě Moravy padají pod náporem větru stromy, na některých místech nejde elektřina",
+   "perex": "Zejména padající či polámané stromy na silnicích a výpadky dodávek elektrického proudu hlásí o novoročním večeru minimálně stovky domácností na Zlínsku a Vizovicku. Důvodem je silný vítr, před nímž va",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-zlinsky-kraj-na-zlinsku-a-vizovicku-padaji-pod-naporem-vetru-stromy-na-nekterych-mistech-nejde-elektrina-40616399",
+   "date": "2027-01-01T22:05:28Z",
+   "sections": [
+    "Zlínský kraj",
+    "Domácí",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616397",
+   "title": "Novoroční příměří mezi Ukrajinou a Ruskem skončilo. Rusové hned zaútočili",
+   "perex": "Ve 22:01 SEČ v pátek skončilo druhé ze tří svátečních příměří dohodnutých mezi Ukrajinou a Ruskem. Obě strany hlásily jeho porušování, zřekly se však vzdušných úderů na vzdálené cíle. Už krátce po sko",
+   "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-novorocni-primeri-mezi-ukrajinou-a-ruskem-skoncilo-40616397",
+   "date": "2027-01-01T21:16:48Z",
+   "sections": [
+    "Válka na Ukrajině",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616396",
+   "title": "V Malé Fatře zabloudily dvě české turistky, pomohli jim horští záchranáři",
+   "perex": "Dvě české turistky se v pátek dostaly do nesnází v Malé Fatře, když v nepříznivém počasí opustily vyznačenou turistickou trasu. Na pomoc jim vyrazili horští záchranáři.",
+   "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-male-fatre-zabloudily-dve-ceske-turistky-pomohli-jim-horsti-zachranari-40616396",
+   "date": "2027-01-01T20:56:58Z",
+   "sections": [
+    "Evropa",
+    "Zahraniční",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40616357",
    "title": "Na Nový rok hořela na Pardubicku kotelna, hasičům pomohlo prohořelé potrubí",
    "perex": "Tři hasičské jednotky vyjížděly 1. ledna, v noci kolem půl druhé, k požáru kotelny rodinného domu v obci Rohoznice na Pardubicku. Vzhledem k tomu, že obec leží těsně u hranice Královéhradeckého kraje,",
@@ -636,63 +695,6 @@
     "Válka na Ukrajině",
     "Stalo se",
     "Zahraniční"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616245",
-   "title": "Írán obnovuje vojenské kapacity a podzemní továrny",
-   "perex": "Americko-izraelské útoky výrazně omezily sílu Íránu, jeho zásoby střel se však nepodařilo zlikvidovat. Írán také opravuje podzemní sklady a podzemní továrny, takže je schopen vyrábět stovky dronů měsí",
-   "url": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-iran-obnovuje-vojenske-kapacity-a-podzemni-tovarny-40616245",
-   "date": "2027-01-01T08:34:08Z",
-   "sections": [
-    "Blízký a Střední východ",
-    "Zahraniční",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616078",
-   "title": "Některé benzinky okamžitě citelně zdražily",
-   "perex": "S Novým rokem a koncem státní regulace některé čerpací stanice okamžitě zdražily pohonné hmoty. Za litr nafty si tak mnohde řidiči připlatí kolem dvou korun, za benzín o něco méně.",
-   "url": "https://www.novinky.cz/clanek/ekonomika-nektere-benzinky-okamzite-citelne-zdrazily-nafta-u-dalnice-uz-stoji-i-43-korun-40616078",
-   "date": "2027-01-01T08:21:00Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616331",
-   "title": "V Riegrových sadech zemřel muž. Pyrotechnika mu explodovala do obličeje",
-   "perex": "Policisté o silvestrovské noci vyjížděli do Riegrových sadů v Praze k mrtvému muži. Zemřel okamžitě po zásahu pyrotechniky, podle svědků mu explodovala do obličeje.",
-   "url": "https://www.novinky.cz/clanek/krimi-v-riegrovych-sadech-zemrel-muz-40616331",
-   "date": "2026-12-31T23:52:30Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Hlavní město Praha"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40616330",
-   "title": "Na Národní třídě hořela fasáda domu. Zřejmě po zásahu pyrotechnikou",
-   "perex": "Pražští hasiči zasahovali u požáru fasády domu na Národní třídě v centru Prahy. Tramvajový provoz byl zastaven.",
-   "url": "https://www.novinky.cz/clanek/krimi-na-narodni-tride-hori-fasada-tramvaje-stoji-40616330",
-   "date": "2026-12-31T23:36:36Z",
-   "sections": [
-    "Krimi",
-    "Stalo se",
-    "Hlavní město Praha"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615875",
-   "title": "Čočka na Nový rok má přinést peníze. Co dalšího podle pověr zajistí štěstí a hojnost?",
-   "perex": "Nový rok není jen začátkem dalšího kalendářního období, ale také dnem, se kterým se od nepaměti pojí řada lidových tradic a pověr. Jednou z nejznámějších je konzumace čočky, která má podle našich před",
-   "url": "https://www.novinky.cz/clanek/lifestyle-cocka-na-novy-rok-ma-prinest-penize-co-dalsiho-podle-pover-zajisti-stesti-a-hojnost-40615875",
-   "date": "2026-12-31T23:32:00Z",
-   "sections": [
-    "Lifestyle"
    ]
   }
  ]
