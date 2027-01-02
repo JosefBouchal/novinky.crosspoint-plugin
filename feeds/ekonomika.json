@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "id": "https://www.novinky.cz/clanek/40616475",
+   "title": "Tesla dosáhla rekordního prodeje elektromobilů",
+   "perex": "Americká automobilka Tesla dodala v loňském roce zákazníkům po celém světě rekordních téměř 1,84 milionu elektromobilů. Společnost miliardáře Elona Muska se tak po dvou letech vrátila k růstu prodeje ",
+   "url": "https://www.novinky.cz/clanek/ekonomika-tesla-dosahla-rekordniho-prodeje-elektromobilu-40616475",
+   "date": "2027-01-02T15:33:14Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616158",
+   "title": "Kolik sleďů za tresku? V Evropě se od ledna mění přes tisíc zákonů, některé změny jsou kuriózní",
+   "perex": "Polsko stanovuje směnný poměr sledě vůči tresce, Rakousko mění karanténní vyhlášku ještě z dob císaře Františka Josefa I. a v Česku se kvůli přejmenování jednoho ministerstva upravuje jedenáct právníc",
+   "url": "https://www.novinky.cz/clanek/ekonomika-kolik-sledu-za-tresku-v-evrope-se-od-ledna-meni-pres-tisic-zakonu-nektere-zmeny-jsou-kuriozni-40616158",
+   "date": "2027-01-02T12:31:55Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40616351",
+   "title": "Zákaz konopných výrobků připravil v USA o práci tisíce lidí",
+   "perex": "Přijít o práci se nehodí snad nikdy. Pokud ale existuje obzvlášť nevhodná doba, pak je to těsně před Vánoci. Zpřísněná regulace konopí může ve Spojených státech ohrozit přes 200 tisíc pracovních míst.",
+   "url": "https://www.novinky.cz/clanek/ekonomika-zakaz-konopnych-vyrobku-pripravil-v-usa-o-praci-tisice-lidi-40616351",
+   "date": "2027-01-02T12:00:20Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
+   "id": "https://www.novinky.cz/clanek/40615961",
+   "title": "Svět znovu kupuje vinyly. Každá třetí deska vzniká v Česku",
+   "perex": "Gramofonové desky se po letech útlumu vracejí po celém světě. Ve Velké Británii mohou v novém roce předstihnout cédéčka v počtu prodaných kusů, poprvé od roku 1989. Už předloni celosvětové příjmy z pr",
+   "url": "https://www.novinky.cz/clanek/ekonomika-svet-znovu-kupuje-vinyly-kazda-treti-deska-vznika-v-cesku-40615961",
+   "date": "2027-01-02T11:31:11Z",
+   "sections": [
+    "Ekonomika",
+    "Stalo se"
+   ]
+  },
+  {
    "id": "https://www.novinky.cz/clanek/40615117",
    "title": "ZMĚNY 2027: Na daních ušetří rodiče i studenti. Úlevy čekají také firmy",
    "perex": "Desítky tisíc korun budou moci rodiče s dětmi ve školkách ušetřit na dani z příjmů za příští rok. Už od ledna si mohou polepšit pracující studenti, brigádníci či lidé s nadstandardními výdělky. Daňové",
@@ -632,50 +676,6 @@
    "perex": "Státní zemědělská a potravinářská inspekce (SZPI) varuje spotřebitele před dalším kuřecím masem, v němž se při laboratorních testech našla salmonela. Jde o výrobek Kukuřičné kuře spodní stehna - palič",
    "url": "https://www.novinky.cz/clanek/ekonomika-v-kurecich-stehnech-z-lidlu-se-nasla-salmonela-40615480",
    "date": "2026-12-26T09:48:53Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40615110",
-   "title": "Z řemeslníků se v Německu stává luxus",
-   "perex": "Německé domácnosti si připlácejí za servis auta i za návštěvu kadeřníka. Obojí zdražuje výrazně rychleji, než rostou ceny celkově. Řemeslníci promítají do cen dražší materiál, energie a náklady na zam",
-   "url": "https://www.novinky.cz/clanek/ekonomika-z-remeslniku-se-v-nemecku-stava-luxus-40615110",
-   "date": "2026-12-26T09:35:15Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614648",
-   "title": "ZMĚNY 2027: Zdraží plyn i elektřina, rychlá fixace pomůže ušetřit",
-   "perex": "Část domácností si od ledna připlatí za dodávku energií a zdraží i distribuce. Kdo má smlouvu bez pevné ceny nebo mu končí fixace, může vyšší účet zmírnit výběrem levnější nabídky. Novou cenu si lze u",
-   "url": "https://www.novinky.cz/clanek/ekonomika-cena-plyn-elektrina-2027-rychla-fixace-pomuze-usetrit-40614648",
-   "date": "2026-12-26T06:01:42Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614261",
-   "title": "Jak si vybrat pojištění pro lyžování a jak postupovat při nehodě na sjezdovce",
-   "perex": "Období vánočních svátků a přelomu roku přeje cestám za lyžováním, ať už v Česku nebo v zahraničí. Ty se ale mohou řádně prodražit, pokud se na sjezdovce člověk zraní nebo naopak způsobí škodu druhé os",
-   "url": "https://www.novinky.cz/clanek/ekonomika-jak-si-vybrat-pojisteni-pro-lyzovani-a-jak-postupovat-pri-nehode-na-sjezdovce-40614261",
-   "date": "2026-12-26T06:00:00Z",
-   "sections": [
-    "Ekonomika",
-    "Stalo se"
-   ]
-  },
-  {
-   "id": "https://www.novinky.cz/clanek/40614953",
-   "title": "V jeho šatech se vdávala Kennedyová. Valentino teď ztratil zakladatele i miliardy",
-   "perex": "Oblékala světové celebrity Jacqueline Kennedyovou i Julii Robertsovou, teď italská značka Valentino přišla podle svého spolumajitele o většinu hodnoty. Francouzský koncern Kering odepíše zhruba 1,2 mi",
-   "url": "https://www.novinky.cz/clanek/ekonomika-v-jeho-satech-se-vdavala-kennedyova-valentino-ted-ztratil-zakladatele-i-miliardy-40614953",
-   "date": "2026-12-25T21:30:00Z",
    "sections": [
     "Ekonomika",
     "Stalo se"
